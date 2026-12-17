@@ -2,11 +2,9 @@
 
 Reproducible C++/Crypto++ implementation of the protocol in
 
-> J. Alam and S. Maity, "A Hybrid Cryptography based Distributed Scheme for Privacy Preserving Data Auditing in Fog-CPSs", manuscript to be submitted for peer review (not yet published).
-
 The repository implements all six protocol phases (Parameter Generation, Tag Generation, Challenge Generation, Proof Generation, Proof Verification and Audit Verification) with real elliptic-curve cryptography. Around them it provides tests, command-line tools for each entity (CSP, Auditor, Auditee) in file mode and TCP mode, and the scripts that regenerate every measurement.
 
-> **Status.** This release implements the protocol **exactly as specified in the manuscript**. While implementing it we found security issues in the design as currently specified: a storage node can pass audits after deleting the data (A1), an Auditor can fabricate a whole audit interval that Audit Verification accepts (A2), and collusion recovers the secret α (A3). Each one is reproduced by an automated test. See [`docs/KNOWN_ISSUES.md`](docs/KNOWN_ISSUES.md) before drawing security conclusions from this code.
+> **Status.** This release implements the protocol **exactly as specified in the manuscript**. While implementing it we found security issues in the design as currently specified: a storage node can pass audits after deleting the data (A1), an Auditor can fabricate a whole audit interval that Audit Verification accepts (A2), and collusion recovers the secret α (A3). Each one is reproduced by an automated test.
 
 ## Contents
 
