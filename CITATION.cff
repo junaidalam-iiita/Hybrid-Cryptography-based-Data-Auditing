@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the manuscript below. It has not yet been published; this entry will be updated once it is."
+title: "Hybrid Cryptography based Data Auditing: implementation of a hybrid cryptography based distributed scheme for privacy-preserving data auditing in Fog-CPSs"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Alam
+    given-names: Junaid
+    affiliation: "Indian Institute of Information Technology Allahabad"
+  - family-names: Maity
+    given-names: Soumyadev
+    affiliation: "Indian Institute of Information Technology Allahabad"
+repository-code: "https://github.com/junaidalam-iiita/Hybrid-Cryptography-based-Data-Auditing"
+preferred-citation:
+  type: unpublished
+  title: "A Hybrid Cryptography based Distributed Scheme for Privacy Preserving Data Auditing in Fog-CPSs"
+  authors:
+    - family-names: Alam
+      given-names: Junaid
+    - family-names: Maity
+      given-names: Soumyadev
+  status: in-preparation

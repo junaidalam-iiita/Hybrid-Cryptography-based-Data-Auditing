@@ -1,0 +1,20 @@
+date_utc: 2026-12-17T04:41:37Z
+hostname: vm
+kernel: Linux 6.18.44-fc-v2771 x86_64
+Architecture: x86_64
+CPU(s): 2
+Model name: Intel(R) Xeon(R) Processor @ 2.30GHz
+Thread(s) per core: 1
+Core(s) per socket: 2
+Socket(s): 1
+Hypervisor vendor: KVM
+Virtualization type: full
+MemTotal:        8216092 kB
+os: Ubuntu 24.04.5 LTS
+compiler: c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake: cmake version 3.28.3
+crypto++: 8.9
+git_commit: n/a
+git_dirty: yes
+source_sha256: 04b605a9c5a7587585be5a3bc3eeb177fb40942da6a154f9e7e4d93ae63b27d3
+reps_per_config: 50

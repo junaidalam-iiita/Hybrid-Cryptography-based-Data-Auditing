@@ -1,0 +1,30 @@
+fogcps-audit validation report
+date: 2026-12-17T04:51:58Z
+commit: n/a
+build: build-asan
+
+1: [test_group] 191 checks, 0 failures
+1/9 Test #1: test_group .......................   Passed    0.19 sec
+2: chi-square(9) of first index over 20000 seeds: 6.41
+2: [test_prf] 15379 checks, 0 failures
+2/9 Test #2: test_prf .........................   Passed    0.48 sec
+3: [test_encoding] 731 checks, 0 failures
+3/9 Test #3: test_encoding ....................   Passed    0.02 sec
+4: [test_tags] 109 checks, 0 failures
+4/9 Test #4: test_tags ........................   Passed    0.08 sec
+5: [test_messages] 27 checks, 0 failures
+5/9 Test #5: test_messages ....................   Passed    0.03 sec
+6: [test_protocol] 68 checks, 0 failures
+6/9 Test #6: test_protocol ....................   Passed    0.48 sec
+7: P(detect), n=10000, 1% corrupted: C=200 -> 0.8687, C=400 -> 0.9835, C=460 -> 0.9912
+7: n=200 x=2 C=40: empirical 0.3567 vs exact 0.3608 (sd 0.0196, 600 trials)
+7: [test_detection] 4 checks, 0 failures
+7/9 Test #7: test_detection ...................   Passed    2.13 sec
+8: KNOWN ISSUE A1 reproduced: data deleted, 10/10 audits accepted; storage kept 3960 B instead of 148800 B (37.6x smaller)
+8: KNOWN ISSUE A2 reproduced: fabricated 8-round report accepted by the CSP
+8: KNOWN ISSUE A3 reproduced: alpha recovered from one tag and its block (s = 2)
+8: [test_known_issues] 5 checks, 0 failures
+8/9 Test #8: test_known_issues ................   Passed    4.19 sec
+9: cli_end_to_end: OK
+9/9 Test #9: cli_end_to_end ...................   Passed    0.94 sec
+100% tests passed, 0 tests failed out of 9

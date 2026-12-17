@@ -1,0 +1,7 @@
+build/
+build-*/
+results/quick/
+*.o
+.vscode/
+.idea/
+__pycache__/
